@@ -1,13 +1,13 @@
-# Node Base Image
+#node base image
 FROM node:12.2.0-alpine
 
-#Working Directry
+#working directory
 WORKDIR /node
 
-#Copy the Code
+#Copy the code
 COPY . .
 
-#Install the dependecies
+#install the dependencies
 RUN npm install
 RUN npm run test
 EXPOSE 8000
